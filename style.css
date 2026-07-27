@@ -1,0 +1,359 @@
+body{
+    background-color: rgba(10, 10, 10, 0.966);
+    margin: 0;
+    
+}
+.vid{
+    width: 65vw;
+    max-width: 650px;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    
+    
+
+    
+}  
+#vid1{
+    background-color: rgb(41, 41, 43);
+    width: 65vw;
+    max-width: 650px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 8px 6px 3px #080808;
+    border: 2px solid;
+    border-radius: 8px;
+    
+}
+#header{
+    text-align: center;
+    background-color: rgba(134, 134, 133, 0.644);
+    width: 65vw;
+    max-width: 650px;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    margin-top: 25px;
+    box-shadow: 6px 6px 7px  rgb(0, 0, 0), -6px -6px 7px #171717;
+    border-radius: 3px;
+    margin-bottom: 40px ;
+    
+}
+#h11{
+     font-family: "Chill";
+     font-weight: 700;
+     font-size: clamp(1.5rem, 4vw, 3rem);
+     border-bottom: 2px solid black;
+     text-shadow: 6px 5px 4px rgb(0, 0, 0);
+     color: rgb(0, 0, 0);
+     margin: 0px;
+     
+}
+
+#h111{
+     font-family: "Chill";
+     font-weight: 600;
+     
+     font-size: clamp(1.5rem, 4vw, 3rem);
+     padding-bottom: 5px;
+     margin-bottom: 20px;
+     
+     text-shadow: 5px 4px 4px black;
+     color: rgb(0, 0, 0);
+     margin: 0px;
+  
+     
+}
+
+@font-face{
+    src: url(GeistPixel-Regular-VariableFont_ELSH.ttf);
+    font-family: pixel;
+}
+@font-face {
+    src: url(Lacquer-Regular.ttf);
+    font-family: chill;
+}
+@font-face{
+ src: url(Asset-Regular.ttf);
+    font-family: wide;
+}
+@font-face{
+src: url(Syncopate-Regular.ttf);
+    font-family: "light";
+}
+@font-face{
+ src: url(Syncopate-Bold.ttf);
+    font-family: light_bold;
+}
+@font-face{
+ src: url(ZenDots-Regular.ttf);
+    font-family: zen;
+}
+
+
+#header-prod1{
+    text-align: center;
+    background-color: rgba(134, 134, 133, 0.904);
+    width: 65vw;
+    max-width: 650px;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border: 2px solid ;
+    border-radius: 3px;
+    
+    
+}
+#h12{
+     font-family: "Alfa Slab One";
+     font-weight: 300;
+     margin: 0;
+     font-size: clamp(1.5rem, 4vw, 3rem);
+     text-shadow: 7px 7px 8px;
+     box-shadow: 10px 10px 4px #080808;
+
+}
+
+#bcl1{
+    background-image: url(1000039419-Photoroom.png) ;
+    width: 100%;
+    max-width: 2000px;
+    height: auto;
+    max-height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+}
+#h13{
+     font-family: "wide";
+     font-weight: 400;
+     margin: 0;
+     font-size: clamp(1.5rem, 4vw, 3rem);
+     text-shadow: 7px 7px 8px;
+     box-shadow: 10px 6px 3px #080808;
+     
+}
+#bcl2{
+    background-image: url(1000039311.jpg) ;
+    width: 100%;
+    max-width: 2000px;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}
+#header-prod2{
+    text-align: center;
+    background-color: rgba(202, 202, 202, 0.836);
+    width: 65vw;
+    max-width: 650px;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border: 2px solid ;
+    border-radius: 3px;
+    margin-top: 40px;
+}
+a{
+    text-decoration: none;
+    color: #000000;
+}
+#vid2{
+    background-color: rgb(0, 0, 0);
+    width: 65vw;
+    max-width: 650px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 8px 6px 2px #080808;
+    border: 2px solid;
+    border-radius: 8px;
+}
+#bcl3{
+    background-image: url(1000038607-Photoroom.png) ;
+    width: 100%;
+    max-width: 2000px;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    background-size: cover;
+    background-position: bottom;
+    
+}
+#header-prod3{
+    text-align: center;
+    background-color: #c1bbb3b6;
+    width: 65vw;
+    max-width: 650px;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border: 2px solid ;
+    border-radius: 3px;
+    margin-top: 40px;
+    
+}
+#h14{
+     font-family: "light_bold";
+     font-weight: 400;
+     margin: 0;
+     font-size: clamp(1.5rem, 4vw, 3rem);
+     text-shadow: 7px 7px 8px;
+     box-shadow: 10px 6px 3px #080808;
+     color: #181818;
+}
+#vid3{
+    background-color: rgb(0, 0, 0);
+    width: 65vw;
+    max-width: 650px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 8px 6px 2px #080808;
+    border: 2px solid;
+    border-radius: 8px;
+}
+
+#bcl4{
+    background-image: url(1000037937.jpg) ;
+    width: 100%;
+    max-width: 2000px;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    background-size: cover;
+    background-position: bottom;
+}
+#header-prod4{
+    text-align: center;
+    background-color: #000000cb;
+    width: 65vw;
+    max-width: 650px;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border: 2px solid ;
+    border-radius: 3px;
+    margin-top: 40px;
+    
+}
+#h15{
+     font-family: "zen";
+     font-weight: 400;
+     margin: 0;
+     font-size: clamp(1.5rem, 4vw, 3rem);
+     text-shadow: 7px 7px 8px;
+     box-shadow: 10px 6px 3px #080808;
+     color: #fffbfb;
+    
+}
+#vid4{
+    background-color: rgb(0, 0, 0);
+    width: 65vw;
+    max-width: 650px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 8px 6px 2px #080808;
+    border: 2px solid;
+    border-radius: 8px;
+}
+
+#bcl5{
+    background-image: url(1000038265.jpg) ;
+    width: 100%;
+    max-width: 2000px;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    background-size: cover;
+    background-position: bottom;
+}
+#header-prod5{
+    text-align: center;
+    background-color: #494848cb;
+    width: 65vw;
+    max-width: 650px;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border: 2px solid ;
+    border-radius: 3px;
+    margin-top: 40px;
+    
+}
+#h16{
+     font-family: "zen";
+     font-weight: 400;
+     margin: 0;
+     font-size: clamp(1.5rem, 4vw, 3rem);
+     text-shadow: 7px 7px 8px;
+     box-shadow: 10px 6px 3px #080808;
+     color: #dad8d8;
+    
+}
+#vid5{
+    background-color: rgb(0, 0, 0);
+    width: 65vw;
+    max-width: 650px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 8px 6px 2px #080808;
+    border: 2px solid;
+    border-radius: 8px;
+}
+
+#footer1{
+    text-align: center;
+    background-color: #494848cb;
+    width: 65vw;
+    max-width: 650px;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border: 2px solid ;
+    border-radius: 3px;
+    
+}
+#a1{
+    color: #ffffff;
+}
+#a2{
+    color: #ffffff;
+}
+header{
+    background-color: #080808;
+}
+#divx{
+    background-image: url(1000039420.jpg);
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    padding: 20px;
+    background-size: cover;
+    background-position: center;
+
+}
